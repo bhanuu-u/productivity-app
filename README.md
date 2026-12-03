@@ -296,6 +296,18 @@ Planned:
 
 ---
 
+##**Important Note**
+## Development Approach & AI Usage
+
+This project was built primarily with the assistance of AI. I used AI extensively throughout the development process, including planning the architecture, generating code, implementing features, debugging issues, and improving the overall user interface.
+
+This was a fun personal experiment rather than a formal or production-oriented project. I wanted to explore how AI-assisted development could be used to build a complete full-stack application using Spring Boot, Java, SQL, and frontend technologies.
+
+The application was developed iteratively, with AI helping turn ideas into working features and solve implementation challenges along the way.
+
+**Note:** This is an AI-assisted personal project, built purely for fun, experimentation, and exploring full-stack application development.
+
+
 ## Author
 
 Bhanu
